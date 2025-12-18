@@ -1,0 +1,137 @@
+[
+  {
+    "questionNo": "Q1",
+    "question": "Identify if the sentence is direct or indirect speech.<br>Riya said, “I am excited for the trip.”",
+    "options": ["Direct speech", "Indirect speech"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q2",
+    "question": "Identify if the sentence is direct or indirect speech.<br>Tom asked if I could help him.",
+    "options": ["Direct speech", "Indirect speech"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q3",
+    "question": "Identify if the sentence is direct or indirect speech.<br>Dad said, “Be careful.”",
+    "options": ["Direct speech", "Indirect speech"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q4",
+    "question": "Identify if the sentence is direct or indirect speech.<br>“Please give me my notebook,” Sam said.",
+    "options": ["Direct speech", "Indirect speech"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q5",
+    "question": "Identify if the sentence is direct or indirect speech.<br>Sara told her friend that she would call later.",
+    "options": ["Direct speech", "Indirect speech"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q6",
+    "question": "Identify if the sentence is direct or indirect speech.<br>Sam asked me to give him his notebook.",
+    "options": ["Direct speech", "Indirect speech"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q7",
+    "question": "Identify if the sentence is direct or indirect speech.<br>Maya said, “I love painting.”",
+    "options": ["Direct speech", "Indirect speech"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q8",
+    "question": "Identify if the sentence is direct or indirect speech.<br>The teacher told us that we must listen carefully.",
+    "options": ["Direct speech", "Indirect speech"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q9",
+    "question": "Identify if the sentence is direct or indirect speech.<br>Maya said that she loved painting.",
+    "options": ["Direct speech", "Indirect speech"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q10",
+    "question": "Identify if the sentence is direct or indirect speech.<br>The teacher said, “Listen carefully.”",
+    "options": ["Direct speech", "Indirect speech"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q11",
+    "question": "Choose the correct indirect speech.<br>Riya said, “I am excited for the trip.”",
+    "options": [
+      "Riya said that she was excited for the trip.",
+      "Riya said that I am excited for the trip."
+    ],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q12",
+    "question": "Choose the correct indirect speech.<br>Tom said, “I love cricket.”",
+    "options": [
+      "Tom said that they loved cricket.",
+      "Tom said that he loved cricket."
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q13",
+    "question": "Choose the correct indirect speech.<br>Meera said, “My brother is sleeping.”",
+    "options": [
+      "Meera said that her brother was sleeping.",
+      "Meera said that my brother was sleeping."
+    ],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q14",
+    "question": "Choose the correct indirect speech.<br>Sam said, “I will help you.”",
+    "options": [
+      "Sam said that he will help you.",
+      "Sam said that he would help me."
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q15",
+    "question": "Choose the correct indirect speech.<br>Anita said, “It is raining.”",
+    "options": [
+      "Anita said that it was raining.",
+      "Anita told that it is raining."
+    ],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q16",
+    "question": "Direct speech uses quotation marks to show the exact words spoken.",
+    "options": ["True", "False"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q17",
+    "question": "In indirect speech, we always keep the same tense as the original sentence.",
+    "options": ["True", "False"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q18",
+    "question": "The sentence: Riya said, “I am happy,” is direct speech.",
+    "options": ["True", "False"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q19",
+    "question": "In indirect speech, pronouns may change depending on who is speaking.",
+    "options": ["True", "False"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q20",
+    "question": "The sentence: Tom said that he was tired. It is direct speech.",
+    "options": ["True", "False"],
+    "correct": 1
+  }
+]
